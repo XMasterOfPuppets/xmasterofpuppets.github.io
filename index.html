@@ -189,6 +189,14 @@ figcaption{font:400 13px/1.5 var(--mono);color:var(--fraco);margin-top:10px}
 .parte .t p{font-size:18px}
 .imgs{display:grid;gap:32px 12px}
 .imgs.par{grid-template-columns:1fr 1fr;align-items:start}
+.cores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;font:400 14px/1.5 var(--mono)}
+.cores i{display:block;height:clamp(90px,12vw,170px);margin-bottom:10px}
+.cores span{color:var(--fraco)}
+.proto{display:grid;justify-items:center;gap:14px}
+.tela{position:relative;width:min(100%,399px);aspect-ratio:399/784;border:12px solid #0b0908;border-radius:44px;overflow:hidden;background:#fff2cb;box-shadow:0 0 0 1px var(--fio)}
+.tela img,.tela iframe{display:block;width:100%;height:100%;border:0;object-fit:cover;object-position:top}
+.tela button{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);background:var(--fundo);color:var(--claro);padding:10px 24px;white-space:nowrap}
+@media(max-width:600px){.cores{grid-template-columns:1fr 1fr}}
 .tira{grid-template-columns:repeat(5,minmax(0,1fr))}
 .tira figure,.imgs img[src*=macacao],.imgs img[src*=pingente]{background:radial-gradient(ellipse at 50% 100%,#6e000066,transparent 75%),var(--cartao)}
 .tira figcaption{padding:0 12px 14px}
@@ -230,7 +238,7 @@ const projetos=[
  ficha:[['Área','Modelagem, textura e render'],['Contexto','Laboratório de experimentação em 3D'],['Equipe','Projeto individual'],['Ferramentas','Blender e Substance 3D Painter']],giro:1,
  partes:[
  {t:'Pequenos saltos, grandes transformações',x:'O sapo representa aprendizagem, transformação e adaptação. Assim como os anfíbios passam por estágios e se adaptam a ambientes distintos, a Joana simboliza a minha evolução e a descoberta de novas habilidades.',frase:'Assim como um sapo, toda criação começa em um estágio e se transforma a cada novo salto.',imgs:[]},
- {t:'Os estágios',x:'O projeto foi meu laboratório de experimentação no Blender. Cada técnica aprendida, cada dificuldade superada e cada tentativa foi um pequeno salto em direção a um resultado maior.',tira:1,imgs:[['joana-estagio-1','Corpo em blocos simples','1. O bloco'],['joana-estagio-2','Cabeça lisa com olhos e uma orelha ainda em construção','2. O rosto'],['joana-estagio-3','Cabeça com mechas de cabelo','3. O cabelo'],['joana-estagio-4','Personagem vestida, de braços abertos','4. A roupa'],['joana-estagio-5','Joana finalizada, com cor e pose','5. A Joana']]},
+ {t:'Os estágios',x:'O projeto foi meu laboratório de experimentação no Blender. Cada técnica aprendida, cada dificuldade superada e cada tentativa foi um pequeno salto em direção a um resultado maior.',tira:1,imgs:[['joana-estagio-1','Corpo em blocos simples','1. O bloco'],['joana-estagio-2','Cabeça lisa com olhos e uma orelha ainda em construção','2. O rosto'],['joana-estagio-cabelo','Cabeça com mechas de cabelo','3. O cabelo'],['joana-estagio-roupa','Personagem vestida, de braços abertos','4. A roupa'],['joana-estagio-5','Joana finalizada, com cor e pose','5. A Joana']]},
  {t:'Um sapo, dois sapos',x:'O sapo também é um personagem muito interessante visualmente: olhos grandes, formas arredondadas, proporções expressivas e uma silhueta fácil de reconhecer. Ele virou o macacão. E, pendurado na cintura, há um sapinho menor ainda.',par:1,imgs:[['joana-macacao','Macacão verde com rosto de sapo no peito','O macacão'],['joana-pingente','Pingente em forma de sapinho preso ao cinto','O pingente']]},
  {t:'Da forma à cor',x:'Em argila, aparece só a forma. Depois vêm os materiais, do brilho das botas ao rosado das bochechas.',par:1,imgs:[['joana-argila-rosto','Rosto da Joana em argila','Argila'],['joana-rosto','Rosto da Joana com cor','Cor final']]},
  {t:'A malha',x:'Sem o cabelo, dá para ver como o corpo e a roupa foram construídos.',imgs:[['joana-malha','Malha da personagem, sem o cabelo','Malha, sem o cabelo']]}]},
@@ -253,14 +261,16 @@ const projetos=[
  {t:'A estrutura',x:'Cada capítulo tem sua cor, que aparece nas margens, nos títulos e nas imagens. O grid de colunas e a linha de base mantêm a leitura estável enquanto a Jetlab, nos títulos, traz o tom futurista.',imgs:[['echos-espelho','Espelho da revista com as páginas coloridas por capítulo','Espelho das páginas, com uma cor por capítulo']]},
  {t:'Minhas páginas',x:'Fiz o sumário, aberturas de capítulo, o conto “Correção” e matérias e entrevistas de outros três capítulos. Nas páginas sobre um mundo diferente, desenhos em laranja intervêm nas fotos em preto e branco.',imgs:[['echos-correcao','Revista aberta no conto Correção','“Correção”, páginas 10 e 11'],['echos-p12','Ilustração de prédios vistos de baixo, com a lua ao centro','“Correção”, páginas 12 e 13']]},
  {t:'',x:'',par:1,imgs:[['echos-p66','Páginas da matéria Deriva continental','“Deriva continental”, páginas 66 e 67'],['echos-p72','Páginas da matéria Sem humanos','“Sem humanos”, páginas 72 e 73']]}]},
-{id:'nipa',nome:'NIPA',tipo:'UI Design',tags:['Interface','UX writing','Figma'],capa:'nipa-telas',topo:'nipa-telas',
+{id:'nipa',nome:'NIPA',tipo:'UI Design',tags:['Interface','Wireframe','Figma'],capa:'nipa-telas',topo:'nipa-telas',
  resumo:'Redesign do site de um grupo independente de proteção animal de São Paulo, para que adotar e ajudar fiquem a um toque de distância.',
- ficha:[['Área','UX e UI para celular'],['Equipe','Anne Ferreira, João Pedro, Laura Lessa, Matheus Malanga e Nicole Hiromi'],['Ferramentas','Figma, Figma Make, Illustrator, ChatGPT e Claude']],
+ ficha:[['Área','UX e UI para celular'],['Minha parte','Wireframes no Figma, escolha da paleta de cores e decisão de parte dos ícones'],['Equipe','Anne Ferreira, João Pedro, Laura Lessa, Matheus Malanga e Nicole Hiromi'],['Ferramentas','Figma, Figma Make, Illustrator, ChatGPT e Claude']],
  link:['https://nipa-animal.github.io/','Visitar o site'],
  partes:[
  {t:'O problema',x:'O site original tinha hierarquia confusa, textos longos e ícones de estilos diferentes. A página de adoção mostrava pouco além da foto e do nome, e nenhum botão levava direto à ajuda.',imgs:[['nipa-antes','Análise da página de adoção original','Análise da página de adoção original']]},
- {t:'O processo',x:'O diagnóstico partiu de um relatório de discovery e de uma matriz de certezas, suposições e dúvidas. Depois vieram o fluxo de navegação, os wireframes e a reescrita dos textos.',imgs:[['nipa-wireframe','Cinco wireframes das telas do site','Wireframes no Figma']]},
- {t:'O resultado',x:'A nova interface tem menos texto, mais imagens e botões claros. Cada animal ganhou a própria história, com formulário de adoção no site e opções para filtrar, salvar e fixar os favoritos.',imgs:[['nipa-telas','Quatro celulares com as telas finais do site','Telas finais'],['nipa-adocao','Perfil de um animal e página inicial','Perfil de cada animal']]}]},
+ {t:'O wireframe',x:'Depois do diagnóstico e do fluxo de navegação, montei os wireframes no Figma para organizar o conteúdo antes de pensar no visual.',imgs:[['nipa-wireframe','Cinco wireframes das telas do site','Wireframes no Figma']]},
+ {t:'Cores e ícones',x:'Também escolhi a paleta, com laranja, verde e creme, e participei da decisão dos ícones, que no site antigo misturavam estilos.',cores:[['#D57530','Laranja'],['#BC5E39','Laranja escuro'],['#759042','Verde'],['#4F7642','Verde escuro'],['#FFF2CB','Creme']],imgs:[]},
+ {t:'O resultado',x:'A nova interface tem menos texto, mais imagens e botões claros. Cada animal ganhou a própria história, com formulário de adoção no site e opções para filtrar, salvar e fixar os favoritos.',imgs:[['nipa-telas','Quatro celulares com as telas finais do site','Telas finais']]},
+ {t:'Teste o protótipo',x:'O site funciona de verdade. Navegue pelas páginas, conheça os animais e toque nos bichinhos: eles respondem.',proto:['https://nipa-animal.github.io/','nipa-prototipo'],imgs:[]}]},
 {id:'agiliza',nome:'AgilizaONG',tipo:'Identidade visual',tags:['Identidade','Motion','Branding'],capa:'agiliza-metro',topo:'agiliza-metro',
  resumo:'Identidade visual e motion para uma consultoria que ajuda ONGs a se profissionalizar.',
  ficha:[['Área','Identidade visual e motion'],['Minha parte','A maior parte das animações, todo o texto do guia da marca e mockups como a camiseta, as canetas e o cartaz do metrô'],['Contexto','Projeto integrado do 2º semestre de Design, ESPM'],['Equipe','Anne Larissa Ferreira, Flavia Guimarães, Isabel Assada, Laura Lessa e Mariana Valentini']],
@@ -301,7 +311,7 @@ const abre=i=>{const p=projetos[i],n=projetos[(i+1)%projetos.length];let c=0;cle
  const titulo=`<div><div class="m v">${dois(i+1)} — ${p.tipo}</div><h1>${p.nome}</h1><p>${p.resumo}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div>${p.link?`<a class="m liga" style="margin-top:20px" href="${p.link[0]}" target="_blank" rel="noopener">${p.link[1]}&nbsp;<span class="v">→</span></a>`:''}</div>`;
  caso.innerHTML=(p.giro?`<section class="topo giro">${titulo}<div class="roda"><img id="quadro" src="${quadro('',0)}" width="600" height="800" draggable="false" alt="Joana, personagem 3D de macacão verde de sapinho e botas amarelas"><input id="angulo" type="range" min="0" max="23" value="0" aria-label="Girar a Joana"><div><button class="bt" type="button" id="pausa">Pausar</button><button class="bt" type="button" id="argila">Ver em argila</button></div></div></section>`:`<section class="topo"><img src="img/${p.topo}.webp" alt="">${titulo}</section>`)
  +`<section class="ficha">${p.ficha.map(([a,b])=>`<div><div class="m v">${a}</div><p>${b}</p></div>`).join('')}</section>`
- +p.partes.map(q=>`<section class="bloco parte ${q.t?'':'junta'}">${q.t?`<div class="t surge"><div><div class="m v">— ${dois(++c)}</div><h2>${q.t}</h2></div>${q.x?`<p>${q.x}</p>`:''}</div>`:''}${q.frase?`<blockquote class="surge">“${q.frase}”</blockquote>`:''}${q.imgs.length?`<div class="imgs ${q.par?'par':q.tira?'tira':''}" ${q.tira?'tabindex="0" role="group" aria-label="Estágios da criação"':''}>${q.imgs.map(fig).join('')}</div>`:''}</section>`).join('')
+ +p.partes.map(q=>`<section class="bloco parte ${q.t?'':'junta'}">${q.t?`<div class="t surge"><div><div class="m v">— ${dois(++c)}</div><h2>${q.t}</h2></div>${q.x?`<p>${q.x}</p>`:''}</div>`:''}${q.frase?`<blockquote class="surge">“${q.frase}”</blockquote>`:''}${q.cores?`<div class="cores surge">${q.cores.map(([h,n])=>`<div><i style="background:${h}"></i>${n}<br><span>${h}</span></div>`).join('')}</div>`:''}${q.proto?`<div class="proto surge"><div class="tela"><img src="img/${q.proto[1]}.webp" alt="Página inicial do protótipo" loading="lazy"><button class="bt" type="button" data-u="${q.proto[0]}">Abrir aqui</button></div><a class="m liga" href="${q.proto[0]}" target="_blank" rel="noopener">Abrir em outra aba&nbsp;<span class="v">→</span></a></div>`:''}${q.imgs.length?`<div class="imgs ${q.par?'par':q.tira?'tira':''}" ${q.tira?'tabindex="0" role="group" aria-label="Estágios da criação"':''}>${q.imgs.map(fig).join('')}</div>`:''}</section>`).join('')
  +`<a class="prox" href="#${n.id}"><img src="img/${n.topo||n.capa}.webp" alt="" loading="lazy"><div class="m v">— Próximo projeto</div><h2>${n.nome}</h2><div class="m">${n.tipo} <span class="v">→</span></div></a>`;
  if(p.giro){const q=$('quadro'),r=$('angulo'),b=$('pausa'),a=$('argila'),cores=carrega('');let barro=null,pre=cores,g=null;
   const poe=k=>{k=(k%24+24)%24;r.value=k;q.src=pre[k].src};
@@ -313,6 +323,7 @@ const abre=i=>{const p=projetos[i],n=projetos[(i+1)%projetos.length];let c=0;cle
   q.addEventListener('pointermove',e=>{if(g)poe(g[1]-Math.round((e.clientX-g[0])/16))});
   ['pointerup','pointercancel'].forEach(t=>q.addEventListener(t,()=>g=null));
   anda(!calmo)}
+ caso.querySelectorAll('.tela button').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=b.dataset.u;f.title='Protótipo do site do NIPA';b.parentNode.replaceChildren(f);f.focus()}));
  surge(caso);caso.querySelectorAll('video').forEach(v=>cine.observe(v));casa.hidden=true;caso.hidden=false;$('marca').textContent='← LLN';$('barra').classList.add('dentro');document.title=p.nome+' | Laura Lessa Nascimento';scrollTo({top:0,behavior:'instant'})};
 /* cada projeto tem endereço próprio, ex.: lessa.art.br/#nipa */
 const rota=()=>{const h=location.hash.slice(1),i=projetos.findIndex(p=>p.id===h);
