@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laura Lessa Nascimento</title>
+<meta name="claude:search" content="Personal design portfolio, in English. Dark, warm look with off-white, blood red, huge glitching serif type and film grain. Seven interface, 3D, identity, packaging and editorial projects open their own pages, and a 3D character spins 360 degrees. Includes an introduction, tools and contact.">
+<meta name="description" content="Portfolio of Laura Lessa Nascimento, Design student at ESPM in São Paulo: interfaces, 3D, identity, editorial and packaging.">
+<meta name="theme-color" content="#1A1714">
+<link rel="alternate" hreflang="pt-BR" href="https://lessa.art.br/">
+<link rel="alternate" hreflang="en" href="https://lessa.art.br/en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231A1714'/%3E%3Cpath d='M9 6h7v2h-2v15h6l2-5h2l-1 8H9v-2h2V8H9z' fill='%23B20000'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Space+Mono:wght@400;700&family=Tinos:wght@700&display=swap">
+<style>
+/* Cores do Figma: mude aqui e tudo acompanha */
+:root{color-scheme:dark;--fundo:#1A1714;--cartao:#231F1C;--claro:#EBE5D7;--texto:#A79C8A;--fraco:#8A8070;--sangue:#B20000;--fio:#3A3430;--sinal:#E8453A;--serifa:Tinos,"Times New Roman",serif;--mono:"Space Mono",monospace;--lado:clamp(20px,4vw,48px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--fundo);color:var(--claro);font:400 16px/1.7 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:99;pointer-events:none;opacity:.35;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+::selection{background:var(--sangue);color:var(--claro)}
+h1,h2,h3{font-family:var(--serifa);font-weight:700;line-height:1.02;margin:0;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0;max-width:66ch;color:var(--texto)}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.m{font:400 13px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fraco)}
+.v{color:var(--sinal)}
+.liga{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--claro);position:relative}
+.liga::after{content:"";position:absolute;left:0;bottom:8px;width:0;height:1px;background:var(--sinal);transition:width .3s}
+.liga:hover::after{width:100%}
+section,footer{padding-inline:var(--lado)}
+.bloco{padding-block:clamp(72px,9vw,120px);border-top:1px solid var(--fio)}
+:focus-visible{outline:2px solid var(--sinal);outline-offset:4px}
+[hidden]{display:none!important}
+.js .surge{opacity:0;transform:translateY(32px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.js .surge.ok{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .surge{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px var(--lado);border-bottom:1px solid transparent;transition:background .4s}
+nav.rolou,nav.dentro{background:#1a1714f0;border-color:var(--fio)}
+nav div{display:flex;gap:clamp(14px,3vw,32px)}
+@media(max-width:420px){nav .m{letter-spacing:0}nav div{gap:12px}}
+</style>
+<nav id="barra" aria-label="Main">
+  <a class="m liga" href="#inicio" id="marca">LLN</a>
+  <div><a class="m liga" href="#projetos">Projects</a><a class="m liga" href="#sobre">About</a><a class="m liga" href="#contato">Contact</a><a class="m liga v" id="idioma" href="../index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Versão em português">PT</a></div>
+</nav>
+
+<main id="casa">
+<!-- ABERTURA -->
+<style>
+.abre{position:relative;min-height:100svh;display:flex;flex-direction:column;padding-top:96px;overflow:hidden;background:radial-gradient(ellipse 70% 80% at 100% 0,#6e0000a6 0,transparent 70%)}
+.abre .linha{display:flex;justify-content:space-between;gap:24px}
+.abre h1{margin-top:auto;padding-block:48px 24px;font-size:clamp(88px,19vw,264px);line-height:.92;letter-spacing:-.02em}
+.falha{display:block;position:relative;width:max-content}
+.oca{color:transparent;-webkit-text-stroke:1.5px var(--claro)}
+.falha::before,.falha::after{content:attr(data-t);position:absolute;inset:0;opacity:0;-webkit-text-stroke:0;pointer-events:none}
+.falha::before{color:var(--sangue);animation:f1 4s steps(1) infinite}
+.falha::after{color:#000;animation:f2 4s steps(1) infinite .15s}
+@keyframes f1{0%{clip-path:inset(40% 0 50% 0);transform:translateX(-6px);opacity:1}5%{clip-path:inset(10% 0 80% 0);transform:translateX(6px);opacity:1}10%{clip-path:inset(70% 0 10% 0);transform:translateX(-4px);opacity:1}15%{clip-path:inset(30% 0 60% 0);transform:translateX(4px);opacity:1}20%,100%{opacity:0}}
+@keyframes f2{0%{clip-path:inset(60% 0 20% 0);transform:translateX(5px);opacity:1}5%{clip-path:inset(20% 0 70% 0);transform:translateX(-5px);opacity:1}10%{clip-path:inset(80% 0 5% 0);transform:translateX(3px);opacity:1}15%{clip-path:inset(5% 0 85% 0);transform:translateX(-3px);opacity:1}20%,100%{opacity:0}}
+.abre .pe{align-items:center;border-top:1px solid var(--fio);padding-block:14px}
+@media(max-width:600px){.abre .some{display:none}.abre h1{font-size:28vw}}
+</style>
+<section class="abre" id="inicio">
+  <div class="linha m"><div>Academic portfolio<br>ESPM, 2026</div><div class="some" style="text-align:right">Design student<br>São Paulo, BR</div></div>
+  <h1 aria-label="Laura Lessa"><span class="falha" data-t="Laura" aria-hidden="true">Laura</span><span class="falha oca" data-t="Lessa" aria-hidden="true">Lessa</span></h1>
+  <div class="linha pe"><span class="m some" style="text-transform:none;letter-spacing:0">Interfaces. 3D. Editorial. Identity. Packaging.</span><a class="m liga" href="#projetos">View projects&nbsp;<span class="v">→</span></a></div>
+</section>
+
+<!-- PROJETOS -->
+<style>
+.cab{display:grid;gap:10px;margin-bottom:48px}
+.cab h2{font-size:clamp(44px,6.4vw,88px)}
+.grade{display:grid;gap:12px;grid-template-columns:1.2fr 1fr 1fr;grid-auto-rows:minmax(300px,24vw)}
+.carta{position:relative;display:block;overflow:hidden;background:var(--cartao);text-decoration:none}
+.carta:first-child{grid-row:span 2}
+@media(min-width:901px){.carta:last-child{grid-column:span 2}}
+.carta>img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 20%;filter:grayscale(20%) contrast(1.05);transition:transform .7s cubic-bezier(.16,1,.3,1),filter .7s}
+.carta:hover>img{transform:scale(1.05);filter:none}
+.carta.perfect-match>img{object-position:67% 50%}
+.carta.echos>img{object-position:0 0}
+.carta.limiar:first-child>img{object-position:17% 0}
+.carta.joana{background:radial-gradient(ellipse at 100% 0,#6e0000cc,transparent 70%),var(--cartao)}
+.carta.joana>img{object-fit:contain;object-position:50% 0;height:128%;filter:none}
+.carta.joana:hover>img{transform:none}
+.carta::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#1a1714 0,#1a1714e0 30%,#1a171466 52%,transparent 80%)}
+.info{position:absolute;inset:auto 0 0;z-index:1;padding:22px;display:grid;gap:6px}
+.info h3{font-size:clamp(28px,2.7vw,40px)}
+.info i{font:400 13px/1.5 var(--mono);color:var(--claro);opacity:0;transition:opacity .4s}
+.carta.perfect-match::after{background:linear-gradient(to top,#1a1714 0,#1a1714d9 14%,transparent 34%)}
+.carta.perfect-match>img{filter:brightness(1.25) contrast(1.08)}
+.carta:hover i,.carta:focus-visible i{opacity:1}
+@media(hover:none){.info i{opacity:1}}
+@media(max-width:900px){.grade{grid-template-columns:1fr 1fr;grid-auto-rows:minmax(280px,44vw)}.carta:first-child{grid-column:1/-1}}
+@media(max-width:560px){.grade{grid-template-columns:1fr;grid-auto-rows:320px}}
+</style>
+<section class="bloco" id="projetos">
+  <div class="cab surge"><div class="m v">— Selected work</div><h2>Projects</h2><p>The screens, videos and printed pieces shown here are in Portuguese, the language they were designed in.</p></div>
+  <div class="grade" id="grade"></div>
+</section>
+
+<!-- SOBRE -->
+<style>
+.dupla{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,7vw,112px);margin-top:40px}
+.dupla h2{font-size:clamp(36px,5vw,68px);margin-bottom:32px}
+.dupla h3{font-size:28px;margin:32px 0 10px}
+.dupla p+p{margin-top:14px}
+.livre{display:flex;align-items:center;gap:12px;margin-top:40px;font:400 15px var(--mono)}
+.livre::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--sinal)}
+.lista{padding-bottom:26px;margin-bottom:26px;border-bottom:1px solid var(--fio)}
+.lista ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;font:400 15px/1.5 var(--mono)}
+.lista li{transition:color .2s,transform .2s}.lista li:hover{color:var(--sinal);transform:translateX(4px)}
+figure{margin:0}
+figure img,figure video{display:block;width:100%;height:auto}
+figcaption{font:400 13px/1.5 var(--mono);color:var(--fraco);margin-top:10px}
+@media(max-width:820px){.dupla{grid-template-columns:1fr}}
+</style>
+<section class="bloco" id="sobre">
+  <div class="m v surge">— About me</div>
+  <div class="dupla">
+    <div class="surge">
+      <h2>Design as a language, not as decoration.</h2>
+      <p>My relationship with technology began long before I thought of it as a profession. Games and animation made me curious about how worlds, characters and interfaces were built. Over time, that stopped being only an observer’s curiosity and became that of someone who wants to create.</p>
+      <h3>From games to 3D</h3>
+      <p>Titles like Assassin’s Creed and Ni no Kuni made me pay attention not only to the stories, but also to the settings, the atmosphere and how each detail builds an experience. I want to keep exploring 3D, because it brings together technique, storytelling and visual experimentation.</p>
+      <h3>What university changed</h3>
+      <p>Studying Design at ESPM, I came to understand that designing is also research, strategy, accessibility and responsibility. <a href="#limiar">Limiar</a> showed me how technology can bring the digital and the physical closer and create more human experiences. <a href="#echos">Echos</a> deepened my interest in storytelling, visual direction and different ways of communicating an idea.</p>
+      <h3>Among books</h3>
+      <p>When I hit a creative block, books are often where I find a way off the obvious path: a mental image, an atmosphere, a character. That’s why I like working with symbols and concepts instead of relying only on literal representations.</p>
+      <h3>What I believe in</h3>
+      <p>I value curiosity, experimentation, empathy and the freedom to explore different paths. To me, design doesn’t exist only to make something beautiful: it should also communicate, provoke, make experiences easier and, when possible, have a positive impact.</p>
+      <p>I’m still building my own visual language, and I see that as an important part of the process.</p>
+      <div class="livre">Available for internships and freelance work</div>
+    </div>
+    <div class="surge">
+      <div class="lista"><div class="m v">Design</div><ul><li>Art direction</li><li>UI / UX</li><li>Branding</li><li>Motion design</li><li>Editorial design</li></ul></div>
+      <div class="lista"><div class="m v">Tools</div><ul><li>Figma</li><li>Illustrator</li><li>InDesign</li><li>After Effects</li><li>Blender</li><li>Substance Painter</li><li>Canva</li><li>Microsoft Office</li></ul></div>
+      <div class="lista"><div class="m v">Education</div><ul><li>Bachelor’s in Design, ESPM</li><li>2025 to present</li><li>São Paulo, Brazil</li></ul></div>
+      <figure><img src="../img/sobre-corvo.webp" alt="The Raven, by Edgar Allan Poe, among candles, roses and black feathers" loading="lazy" width="900" height="1125"><figcaption>“The Raven”, an editorial photo shoot made with Anne Larissa Ferreira, Flavia Guimarães and Isabel Assada</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<style>
+.contato{background:radial-gradient(ellipse 60% 90% at 100% 0,#6e000080,transparent 70%)}
+.contato h2{font-size:clamp(46px,7.6vw,108px);margin:36px 0 24px;max-width:10ch}
+.email{font:700 clamp(23px,3.6vw,44px)/1.2 var(--serifa);margin-top:40px;min-height:48px;text-align:left;overflow-wrap:anywhere;transition:color .3s}
+.email:hover{color:var(--sinal)}
+</style>
+<section class="bloco contato" id="contato">
+  <div class="m v surge">— Contact</div>
+  <div class="surge"><h2>Shall we create something together?</h2>
+  <p>Open to internships, collaborations, freelance projects and any conversation about design.</p>
+  <button class="email" type="button" id="email">LauraLessa423@gmail.com</button>
+  <div class="m" id="aviso" aria-live="polite">Click to copy</div>
+  <div style="margin-top:32px"><a class="m liga" href="https://www.linkedin.com/in/laura-lessa-nascimento-221330350/" target="_blank" rel="noopener">LinkedIn&nbsp;<span class="v">→</span></a></div></div>
+</section>
+</main>
+
+<!-- PÁGINA DE PROJETO -->
+<style>
+.topo{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:flex-end;padding-block:120px 64px;overflow:hidden}
+.topo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:grayscale(15%) contrast(1.05) brightness(.72)}
+.topo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--fundo) 6%,#1a1714eb 42%,#1a17148c 68%,#1a171426 100%)}
+.topo>div{position:relative;z-index:1}
+.topo h1{font-size:clamp(60px,12vw,176px);line-height:.92;letter-spacing:-.02em;margin-block:20px 24px}
+.topo p{font-size:clamp(18px,1.7vw,22px);line-height:1.55;color:var(--claro);max-width:46ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.tags span{font:400 13px/1.5 var(--mono);color:var(--sinal);border:1px solid var(--sangue);background:#b200001f;padding:3px 10px}
+.topo.giro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:32px;padding-block:88px 40px;background:radial-gradient(ellipse 60% 80% at 80% 30%,#6e0000b3,transparent 70%)}
+.topo.giro::after{display:none}
+.roda{display:grid;justify-items:center;gap:8px}
+.roda img{width:auto;max-width:100%;height:min(68svh,720px);aspect-ratio:3/4;object-fit:contain;cursor:grab;touch-action:pan-y;user-select:none}
+.roda img:active{cursor:grabbing}
+.roda input{width:min(100%,360px);height:44px;accent-color:var(--sangue)}
+.roda div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.bt{min-height:44px;padding:6px 16px;border:1px solid var(--fraco);font:400 14px var(--mono)}
+.bt:hover{border-color:var(--sinal);color:var(--sinal)}
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;padding-block:56px;border-top:1px solid var(--fio)}
+.ficha p{margin-top:10px;color:var(--claro)}
+.parte{padding-block:clamp(56px,7vw,96px)}
+.parte .t{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 48px;margin-bottom:40px}
+.parte h2{font-size:clamp(32px,4vw,56px);margin-top:10px}
+.parte .t p{font-size:18px}
+.imgs{display:grid;gap:32px 12px}
+.imgs.par{grid-template-columns:1fr 1fr;align-items:start}
+.cores{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;font:400 14px/1.5 var(--mono)}
+.cores i{display:block;height:clamp(90px,12vw,170px);margin-bottom:10px}
+.cores span{color:var(--fraco)}
+.proto{display:grid;justify-items:center;gap:14px}
+.tela{position:relative;width:min(100%,399px);aspect-ratio:399/784;border:12px solid #0b0908;border-radius:44px;overflow:hidden;background:#fff2cb;box-shadow:0 0 0 1px var(--fio)}
+.tela img,.tela iframe{display:block;width:100%;height:100%;border:0;object-fit:cover;object-position:top}
+.tela button{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);background:var(--fundo);color:var(--claro);padding:10px 24px;white-space:nowrap}
+@media(max-width:600px){.cores{grid-template-columns:1fr 1fr}}
+.tira{grid-template-columns:repeat(5,minmax(0,1fr))}
+.tira figure,.imgs img[src*=macacao],.imgs img[src*=pingente]{background:radial-gradient(ellipse at 50% 100%,#6e000066,transparent 75%),var(--cartao)}
+.tira figcaption{padding:0 12px 14px}
+blockquote{margin:0;font:700 clamp(30px,4.6vw,64px)/1.12 var(--serifa);letter-spacing:-.01em;max-width:32ch;text-wrap:balance;color:var(--claro);padding-top:12px}
+@media(max-width:820px){.tira{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--lado)*-1);padding-inline:var(--lado);scroll-padding-inline:var(--lado)}.tira figure{flex:0 0 68%;scroll-snap-align:start}}
+.junta{border-top:0;padding-top:0}
+.imgs img[src*=malha]{max-width:520px;margin-inline:auto}
+.prox{position:relative;display:block;overflow:hidden;border-top:1px solid var(--fio);padding:80px var(--lado);text-decoration:none}
+.prox img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(40%);opacity:.22;transition:transform .7s}
+.prox:hover img{transform:scale(1.04)}
+.prox h2{position:relative;font-size:clamp(46px,8vw,116px);margin-block:14px}
+.prox .m{position:relative}
+@media(max-width:820px){.parte .t{grid-template-columns:1fr}.topo.giro{grid-template-columns:1fr}.roda img{height:58svh}}
+@media(max-width:600px){.imgs.par{grid-template-columns:1fr}}
+</style>
+<main id="caso" tabindex="-1" style="outline:0" hidden></main>
+
+<footer class="m" style="display:flex;justify-content:space-between;gap:16px;padding-block:20px;border-top:1px solid var(--fio)"><span>© 2026 Laura Lessa</span><span>São Paulo, Brazil</span></footer>
+
+<script>
+{
+/* ---------- PROJETOS: troque os textos aqui ----------
+   imgs: [arquivo na pasta img, descrição, legenda]. par:1 põe duas imagens lado a lado */
+const projetos=[
+{id:'limiar',nome:'Limiar',tipo:'UI Design',tags:['Interface','Research','Accessibility'],capa:'limiar-telas',topo:'limiar-telas',
+ resumo:'An app that makes art education more engaging and accessible for elementary and middle school children.',
+ link:['https://www.figma.com/proto/NBJExuL79LiumwJGoinSXd/Limiar?node-id=1-4&starting-point-node-id=1%3A4','Open the prototype'],
+ ficha:[['Scope','Research, UX and UI'],['My role','Worked on the project end to end, from research to the Figma prototype'],['Team','Anne Ferreira, João Pedro, Laura Lessa, Matheus Malanga and Nicole Hiromi. Inclusive design stage: Anne, Laura and Matheus']],
+ partes:[
+ {t:'The challenge',x:'How can design help schools value art education? We interviewed teachers, students, parents, school coordinators and former students, and the same complaints kept coming up: too much theory, too little practice and a lack of materials.',imgs:[['limiar-telas','Student profile and teacher home screen','Student profile and teacher home screen']]},
+ {t:'The solution',x:'Interactive lessons, achievements and a community for sharing work encourage creative autonomy, with activities that use recyclable materials. Technology doesn’t replace hands-on experiences: it makes them stronger. Mono, the chameleon, stands for children’s curiosity and runs through the whole identity.',par:1,imgs:[['limiar-conquistas','Achievements screen flow','Achievements flow'],['limiar-mono','Mono, the chameleon mascot','Mono, the mascot']]},
+ {t:'Inclusive design',x:'In a second stage, we revised the app for people with color blindness, people with dyslexia and older adults. Colors gained supporting icons, and the settings let users change the font, enlarge the text, summarize content and listen to narration.',imgs:[['limiar-daltonismo','The same screen simulated in three types of color blindness','Testing the interface in three types of color blindness'],['limiar-ajustes','App screen and accessibility controls','Accessibility settings']]},
+ {t:'What I took from it',x:'What I enjoyed most was exploring design beyond visuals, and understanding how research, empathy and sustainability can turn an idea into a solution with purpose.',imgs:[]}]},
+{id:'perfect-match',nome:'The Perfect Match',tipo:'Packaging',tags:['Packaging','3D','Blender'],capa:'match-luz',topo:'match-luz',
+ resumo:'Packaging for Fiat Lux matches that, once opened, becomes a lantern for a dinner for two.',
+ ficha:[['Scope','Research, packaging, identity, modeling and rendering'],['Team','Individual academic project'],['3D tool','Blender']],
+ partes:[
+ {t:'The idea',x:'How do you turn something as ordinary as a matchbox into part of a special experience? The answer started as a note: packaging that could work as a lamp, with a candle in the middle. Instead of only storing matches, it gains a second purpose.',imgs:[['match-luz','Packaging next to the lit lantern','Packaging and lantern']]},
+ {t:'From box to lantern',x:'An outer sleeve protects a box with cut-out roses. An LED or small candle fits inside, and the cut-outs cast the pattern around the room.',imgs:[['match-lanterna.mp4','Animation of the box being assembled and sliding into its outer sleeve','Packaging assembly, animated in Blender']]},
+ {t:'The matchbox problem',x:'If the packaging becomes a lantern, where do the matches go? My first notes already flagged the risk: without the big box, the small ones would lose their place. The answer was an inner drawer unit that slides out in one piece and keeps the matchboxes organized.',imgs:[['match-gavetas.mp4','Animation of matchboxes being stored in stacked drawers','The drawer unit with the matchboxes']]},
+ {t:'The visual language',x:'I explored dark romantic references, with burgundy tones, strong contrasts and floral elements. The typography, with Playfair Display in the headings, draws on vintage romanticism.',imgs:[['match-faces','The four flat faces of the packaging','The four faces of the packaging'],['match-mesa','Lit lantern on a dinner table','In use']]},
+ {t:'The physical test',x:'I also built a real mockup, cutting the roses one by one with a craft knife. By hand, the cuts didn’t reach the precision the drawing calls for. But with the light on, the box really did become a lantern.',par:1,imgs:[['match-corte','Flat box on a cutting mat, with some of the roses already cut out','The roses, cut by hand'],['match-fisico','Physical mockup lit in the dark, with light passing through the roses','The mockup, lit']]},
+ {t:'The printed sleeve',x:'On paper, the colors and legibility worked very well, even in the smallest text. Instructions on the sleeve itself explain the box’s second life in three steps: take out the inner box, place a small candle inside and enjoy your date.',imgs:[['match-luva-aberta','Printed sleeve laid flat, with its four faces side by side','The printed sleeve, before cutting']]},
+ {t:'',x:'',par:1,imgs:[['match-luva-frente','Printed front with a line in Portuguese that means The match ignites, passion illuminates','The front: “The match ignites, passion illuminates”'],['match-luva-instrucoes','Printed face with the three illustrated instructions','The instructions']]},
+ {t:'What I took from it',x:'More than an aesthetic change, I wanted to create a new relationship between product, packaging and consumer, bringing a functional item closer to the world of decor and emotional experiences. After all, sometimes a small flame is enough to transform a whole room.',imgs:[]}]},
+{id:'joana',nome:'Joana',tipo:'3D Design',tags:['Modeling','Texturing','Rendering'],capa:'joana-00',topo:'',
+ resumo:'My first 3D character, made in small leaps, from her frog overalls to the charm that matches them.',
+ ficha:[['Scope','Modeling, texturing and rendering'],['Context','A lab for experimenting with 3D'],['Team','Individual project'],['Tools','Blender and Substance 3D Painter']],giro:1,
+ partes:[
+ {t:'Small leaps, big transformations',x:'The frog represents learning, transformation and adaptation. Just as amphibians go through stages and adapt to different environments, Joana symbolizes my own evolution and the discovery of new skills.',frase:'Like a frog, every creation begins at one stage and transforms with each new leap.',imgs:[]},
+ {t:'The stages',x:'This project was my lab for experimenting in Blender. Every technique learned, every difficulty overcome and every attempt was a small leap toward something bigger.',tira:1,imgs:[['joana-estagio-1','Body made of simple blocks','1. The block'],['joana-estagio-2','Smooth head with eyes and one ear still in progress','2. The face'],['joana-estagio-cabelo','Head with strands of hair','3. The hair'],['joana-estagio-roupa','Dressed character with open arms','4. The clothes'],['joana-estagio-5','Finished Joana, in color and posed','5. Joana']]},
+ {t:'One frog, two frogs',x:'Frogs are also visually fascinating characters: big eyes, rounded shapes, expressive proportions and an easily recognizable silhouette. This one became her overalls. And hanging from her waist, there’s an even smaller frog.',par:1,imgs:[['joana-macacao','Green overalls with a frog face on the chest','The overalls'],['joana-pingente','Little frog charm attached to the belt','The charm']]},
+ {t:'From shape to color',x:'In clay, only the shape shows. Then come the materials, from the shine of the boots to the blush on her cheeks.',par:1,imgs:[['joana-argila-rosto','Joana’s face in clay','Clay'],['joana-rosto','Joana’s face in color','Final color']]},
+ {t:'The mesh',x:'Without the hair, you can see how the body and clothes were built.',imgs:[['joana-malha','Character mesh, without the hair','Mesh, without the hair']]}]},
+{id:'echos',nome:'Echos',tipo:'Editorial',tags:['Editorial','Illustration','Typography'],capa:'echos-proposta-aberta',topo:'echos-proposta-aberta',
+ resumo:'A 96-page magazine about the future in different languages: fiction, trends, media, history and interviews.',
+ ficha:[['Scope','Editorial design'],['My role','27 of the 96 pages and two cover proposals'],['Format','21 × 28 cm, coated paper'],['Team','Anne Larissa, João Pedro, Laura Lessa, Matheus Inhan and Nicole Murata']],
+ partes:[
+ {t:'The idea',x:'“The future is uncertain, but what does it cost to imagine?” The question that opens the magazine guides its five chapters, from short stories written and illustrated by the group to interviews with people of different ages. Thinking about the future isn’t only guessing what comes next: it’s also considering what kind of world is worth building now.',imgs:[['echos-capa','Two stacked copies of Echos','Printed magazine, with the group’s final cover']]},
+ {t:'My cover proposals',x:'I created two covers using the chapter colors: a city in red, assembled like a mosaic, and another with dark buildings streaked with light. The back cover reads “Everything was designed to work perfectly. Even the emptiness.”',par:1,imgs:[['echos-proposta-vermelha','Red cover with buildings formed by colorful mosaics','Proposal 1'],['echos-proposta-neon','Black cover with buildings drawn in colorful lines','Proposal 2']]},
+ {t:'',x:'',imgs:[['echos-proposta-aberta','Red cover laid open, showing the back cover','Proposal 1 laid open, with the back cover']]},
+ {t:'The structure',x:'Each chapter has its own color, which appears in the margins, headings and images. The column grid and baseline keep reading steady, while Jetlab, in the headings, sets a futuristic tone.',imgs:[['echos-espelho','Magazine flat plan with pages colored by chapter','Flat plan, with one color per chapter']]},
+ {t:'My pages',x:'I designed the table of contents, chapter openers, the short story “Correção” (Correction), and articles and interviews from three other chapters. In the pages about a different world, orange drawings intervene in black-and-white photos.',imgs:[['echos-correcao','Magazine open at the short story Correção','“Correção”, pages 10 and 11'],['echos-p12','Illustration of buildings seen from below, with the moon at the center','“Correção”, pages 12 and 13']]},
+ {t:'',x:'',par:1,imgs:[['echos-p66','Pages from the article Deriva continental','“Deriva continental” (Continental drift), pages 66 and 67'],['echos-p72','Pages from the article Sem humanos','“Sem humanos” (Without humans), pages 72 and 73']]}]},
+{id:'nipa',nome:'NIPA',tipo:'UI Design',tags:['Interface','Wireframe','Figma'],capa:'nipa-telas',topo:'nipa-telas',
+ resumo:'A website redesign for an independent animal rescue group in São Paulo, putting adopting and helping one tap away.',
+ ficha:[['Scope','Mobile UX and UI'],['My role','Wireframes in Figma, choice of color palette and input on some of the icons'],['Team','Anne Ferreira, João Pedro, Laura Lessa, Matheus Malanga and Nicole Hiromi'],['Tools','Figma, Figma Make, Illustrator, ChatGPT and Claude']],
+ link:['https://nipa-animal.github.io/','Visit the website'],
+ partes:[
+ {t:'The problem',x:'The original website had a confusing hierarchy, long texts and icons in different styles. The adoption page showed little beyond a photo and a name, and no button led straight to ways to help.',imgs:[['nipa-antes','Analysis of the original adoption page','Analysis of the original adoption page']]},
+ {t:'The wireframe',x:'After the diagnosis and the navigation flow, I built the wireframes in Figma to organize the content before thinking about visuals.',imgs:[['nipa-wireframe','Five wireframes of the website screens','Wireframes in Figma']]},
+ {t:'Colors and icons',x:'I also chose the palette of orange, green and cream, and took part in choosing the icons, which mixed different styles on the old website.',cores:[['#D57530','Orange'],['#BC5E39','Dark orange'],['#759042','Green'],['#4F7642','Dark green'],['#FFF2CB','Cream']],imgs:[]},
+ {t:'The result',x:'The new interface has less text, more images and clear buttons. Each animal now has its own story, with an adoption form on the website and options to filter, save and pin favorites.',imgs:[['nipa-telas','Four phones showing the final website screens','Final screens']]},
+ {t:'Try the prototype',x:'The website really works. Browse the pages, meet the animals and tap the little critters: they respond. The content is in Portuguese.',proto:['https://nipa-animal.github.io/','nipa-prototipo'],imgs:[]}]},
+{id:'agiliza',nome:'AgilizaONG',tipo:'Visual identity',tags:['Identity','Motion','Branding'],capa:'agiliza-metro',topo:'agiliza-metro',
+ resumo:'Visual identity and motion for a consultancy that helps NGOs become more professional.',
+ ficha:[['Scope','Visual identity and motion'],['My role','Most of the animations, all the copy in the brand guide, and mockups such as the T-shirt, the pens and the subway poster'],['Context','Integrated project, 2nd semester of the Design degree, ESPM'],['Team','Anne Larissa Ferreira, Flavia Guimarães, Isabel Assada, Laura Lessa and Mariana Valentini']],
+ partes:[
+ {t:'The brand',x:'Social impact needs connection, clarity and movement. The connected letters symbolize what AgilizaONG does: bring together people, projects and opportunities. In the symbol, hands interlock in a circle, an image of community and mutual support.',par:1,imgs:[['agiliza-logo.mp4','Animation in which hands form a circle and the name Agiliza ONG appears','Logo animation'],['agiliza-bottons','Pin badges with the interlocking hands symbol','The symbol on pin badges']]},
+ {t:'The visual system',x:'The curves of the symbol leave the logo and become waves that organize every piece. Orange and dark blue provide contrast, with Poppins in the headings and Lato in the body text.',imgs:[['agiliza-cores','Brand guide pages with the color palette and typography','Colors and typography in the brand guide']]},
+ {t:'In motion',x:'On digital displays, the waves sweep in and make room for the message: “Your mission is to inspire, ours is to help your NGO thrive.”',imgs:[['agiliza-painel.mp4','Animated display with a line in Portuguese that means Your mission is to inspire, ours is to help your NGO thrive','Horizontal display for the subway']]},
+ {t:'Applications',x:'The identity went from the bus stop to social media, by way of merchandise and uniforms.',par:1,imgs:[['agiliza-ponto.mp4','Animated vertical display with orange and blue waves','Bus stop display'],['agiliza-camiseta','Dark blue T-shirt with the logo on the back','T-shirt'],['agiliza-metro','AgilizaONG poster in a subway station, with a sign for Vila Sônia','Subway poster'],['agiliza-canetas','Three pens with the logo, in white, orange and blue','Pens']]},
+ {t:'',x:'',imgs:[['agiliza-social','The brand’s social media profile and posts','Social media']]}]},
+{id:'neutra',nome:'Neutra',tipo:'Packaging',tags:['Packaging','Branding','Illustration'],capa:'neutra-faces',topo:'neutra-faces',
+ resumo:'A family of sparkling waters where each flavor speaks to a different audience without losing the unity of the brand.',
+ ficha:[['Scope','Packaging and product line identity'],['My role','The packaging for the apple flavor'],['Context','Project IV: packaging, Design degree, ESPM'],['Team','Anne Larissa, João Pedro Lopes, Laura Lessa, Matheus Inhan and Nicole Murata']],
+ partes:[
+ {t:'The challenge',x:'Balancing unity and differentiation, so that each product has its own personality without losing the essence of the brand. There are five distinct concepts: passion fruit with passiflora, vitamin orange, isotonic tangerine, refreshing lime and apple with sunscreen.',imgs:[['neutra-familia','The five Neutra packages side by side','The Neutra family']]},
+ {t:'The references',x:'Water, well-being, fruit textures and geometric shapes set the tone of the line and its color palette.',imgs:[['neutra-referencias','Board with photos of water, fruit, the body and geometric patterns','Moodboard']]},
+ {t:'My flavor: apple',x:'I took on apple with sunscreen. Red fills the top of the package, the fruit appears cut in half and its core forms a heart. The badges sum up the concept: sunscreen, natural aroma and Polypodium leucotomos.',imgs:[['neutra-maca','Apple packaging, close up and in full','Apple with sunscreen']]},
+ {t:'The system',x:'The structure is always the same: cut fruit at the top, text arched around it and a blue base. The color, the fruit and the badges change. Orange even got its own mascot.',par:1,imgs:[['neutra-laranja','Orange packaging with a mascot','Vitamin orange'],['neutra-tangerina','Tangerine packaging','Isotonic tangerine'],['neutra-maracuja','Passion fruit packaging','Passion fruit with passiflora'],['neutra-limao','Lime packaging','Refreshing lime']]},
+ {t:'',x:'',imgs:[['neutra-faces','The five front faces side by side','The five faces']]}]}
+];
+/* ----------------------------------------------------- */
+const $=i=>document.getElementById(i),casa=$('casa'),caso=$('caso'),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const dois=n=>String(n).padStart(2,'0'),quadro=(v,k)=>`../img/joana-${v}${dois(k)}.webp`;
+const carrega=v=>Array.from({length:24},(_,k)=>{const m=new Image();m.src=quadro(v,k);return m});
+const olho=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('ok');olho.unobserve(e.target)}}),{threshold:.08});
+/* os vídeos tocam sozinhos quando aparecem na tela */
+const cine=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting&&!calmo)e.target.play().catch(()=>{});else e.target.pause()}),{threshold:.35});
+const surge=r=>r.querySelectorAll('.surge').forEach(e=>olho.observe(e));
+
+$('grade').innerHTML=projetos.map((p,i)=>`<a class="carta surge ${p.id}" href="#${p.id}"><img src="../img/${p.capa}.webp" alt=""><div class="info"><i>${p.tags.join(' / ')}</i><div class="m v">${dois(i+1)} — ${p.tipo}</div><h3>${p.nome}</h3></div></a>`).join('');
+/* a Joana também gira no cartão, quando o mouse passa */
+{const c=document.querySelector('.carta.joana'),im=c.querySelector('img');let q=null,k=0,t=0;
+ c.addEventListener('pointerenter',e=>{if(calmo||e.pointerType==='touch')return;q=q||carrega('');clearInterval(t);t=setInterval(()=>{k=(k+1)%24;if(q[k].complete)im.src=q[k].src},110)});
+ c.addEventListener('pointerleave',()=>clearInterval(t))}
+
+const fig=([a,d,l])=>`<figure class="surge">${a.endsWith('.mp4')?`<video src="../img/${a}" poster="../img/${a.slice(0,-4)}-capa.webp" aria-label="${d}" muted loop playsinline controls preload="metadata"></video>`:`<img src="../img/${a}.webp" alt="${d}" loading="lazy">`}<figcaption>${l}</figcaption></figure>`;
+let relogio=0;
+const abre=i=>{const p=projetos[i],n=projetos[(i+1)%projetos.length];let c=0;clearInterval(relogio);
+ const titulo=`<div><div class="m v">${dois(i+1)} — ${p.tipo}</div><h1>${p.nome}</h1><p>${p.resumo}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div>${p.link?`<a class="m liga" style="margin-top:20px" href="${p.link[0]}" target="_blank" rel="noopener">${p.link[1]}&nbsp;<span class="v">→</span></a>`:''}</div>`;
+ caso.innerHTML=(p.giro?`<section class="topo giro">${titulo}<div class="roda"><img id="quadro" src="${quadro('',0)}" width="600" height="800" draggable="false" alt="Joana, a 3D character in green frog overalls and yellow boots"><input id="angulo" type="range" min="0" max="23" value="0" aria-label="Rotate Joana"><div><button class="bt" type="button" id="pausa">Pause</button><button class="bt" type="button" id="argila">View in clay</button></div></div></section>`:`<section class="topo"><img src="../img/${p.topo}.webp" alt="">${titulo}</section>`)
+ +`<section class="ficha">${p.ficha.map(([a,b])=>`<div><div class="m v">${a}</div><p>${b}</p></div>`).join('')}</section>`
+ +p.partes.map(q=>`<section class="bloco parte ${q.t?'':'junta'}">${q.t?`<div class="t surge"><div><div class="m v">— ${dois(++c)}</div><h2>${q.t}</h2></div>${q.x?`<p>${q.x}</p>`:''}</div>`:''}${q.frase?`<blockquote class="surge">“${q.frase}”</blockquote>`:''}${q.cores?`<div class="cores surge">${q.cores.map(([h,n])=>`<div><i style="background:${h}"></i>${n}<br><span>${h}</span></div>`).join('')}</div>`:''}${q.proto?`<div class="proto surge"><div class="tela"><img src="../img/${q.proto[1]}.webp" alt="Prototype home page" loading="lazy"><button class="bt" type="button" data-u="${q.proto[0]}">Open here</button></div><a class="m liga" href="${q.proto[0]}" target="_blank" rel="noopener">Open in a new tab&nbsp;<span class="v">→</span></a></div>`:''}${q.imgs.length?`<div class="imgs ${q.par?'par':q.tira?'tira':''}" ${q.tira?'tabindex="0" role="group" aria-label="Stages of creation"':''}>${q.imgs.map(fig).join('')}</div>`:''}</section>`).join('')
+ +`<a class="prox" href="#${n.id}"><img src="../img/${n.topo||n.capa}.webp" alt="" loading="lazy"><div class="m v">— Next project</div><h2>${n.nome}</h2><div class="m">${n.tipo} <span class="v">→</span></div></a>`;
+ if(p.giro){const q=$('quadro'),r=$('angulo'),b=$('pausa'),a=$('argila'),cores=carrega('');let barro=null,pre=cores,g=null;
+  const poe=k=>{k=(k%24+24)%24;r.value=k;q.src=pre[k].src};
+  const anda=s=>{clearInterval(relogio);if(s)relogio=setInterval(()=>{const k=(+r.value+1)%24;if(pre[k].complete)poe(k)},130);b.textContent=s?'Pause':'Spin';b.dataset.s=s?1:''};
+  b.addEventListener('click',()=>anda(!b.dataset.s));
+  a.addEventListener('click',()=>{const on=pre===cores;pre=on?(barro=barro||carrega('argila-')):cores;a.textContent=on?'View in color':'View in clay';poe(+r.value)});
+  r.addEventListener('input',()=>{anda(false);poe(+r.value)});
+  q.addEventListener('pointerdown',e=>{anda(false);g=[e.clientX,+r.value];q.setPointerCapture(e.pointerId)});
+  q.addEventListener('pointermove',e=>{if(g)poe(g[1]-Math.round((e.clientX-g[0])/16))});
+  ['pointerup','pointercancel'].forEach(t=>q.addEventListener(t,()=>g=null));
+  anda(!calmo)}
+ caso.querySelectorAll('.tela button').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=b.dataset.u;f.title='NIPA website prototype';b.parentNode.replaceChildren(f);f.focus()}));
+ surge(caso);caso.querySelectorAll('video').forEach(v=>cine.observe(v));casa.hidden=true;caso.hidden=false;$('marca').textContent='← LLN';$('barra').classList.add('dentro');document.title=p.nome+' | Laura Lessa Nascimento';scrollTo({top:0,behavior:'instant'})};
+/* cada projeto tem endereço próprio, ex.: lessa.art.br/#nipa */
+const rota=()=>{const h=location.hash.slice(1),i=projetos.findIndex(p=>p.id===h);
+ if(i>=0){abre(i);if(rota.ja)caso.focus({preventScroll:true})}
+ else if(!caso.hidden){clearInterval(relogio);caso.hidden=true;caso.innerHTML='';casa.hidden=false;$('barra').classList.remove('dentro');$('marca').textContent='LLN';document.title='Laura Lessa Nascimento';const e=h&&$(h);if(e)e.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'})}
+ rota.ja=1};
+addEventListener('hashchange',rota);
+/* o botão de idioma abre a mesma página no outro idioma */
+$('idioma').addEventListener('click',e=>{e.currentTarget.href=e.currentTarget.href.split('#')[0]+location.hash});
+const rolou=()=>$('barra').classList.toggle('rolou',scrollY>60);addEventListener('scroll',rolou,{passive:true});rolou();
+$('email').addEventListener('click',async()=>{let ok=1;try{await navigator.clipboard.writeText('LauraLessa423@gmail.com')}catch(e){ok=0}
+ $('aviso').textContent=ok?'Email copied':'Couldn’t copy. Please select the email on the screen.';setTimeout(()=>$('aviso').textContent='Click to copy',3000)});
+surge(casa);rota();
+}
+</script>
+</body>
+</html>
