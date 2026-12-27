@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laura Lessa Nascimento</title>
+<meta name="claude:search" content="Portfólio pessoal de design, em português, com foco em interfaces e 3D. Visual gótico e escuro, com uma rosácea de vitral em 3D que a pessoa gira e alterna entre vidro e malha. Tem projetos em janelas ogivais, apresentação e contato.">
+<meta name="description" content="Portfólio de Laura Lessa Nascimento, estudante de design com foco em interfaces e 3D.">
+<meta name="theme-color" content="#1f0b22">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 31V15Q7 6 16 1Q25 6 26 15V31Z' fill='%23c8173f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;600&family=Grenze:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Cores do site: mude aqui e tudo acompanha */
+:root{color-scheme:dark;--noite:#1f0b22;--lapis:#151a52;--rubi:#8e0f34;--brasa:#ff5c7f;--estanho:#eae3ee;--sombra:#13061a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noite);color:var(--estanho);font:400 19px/1.5 Grenze,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Grenze Gotisch",Grenze,serif;font-weight:600;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(42px,6vw,68px)}
+p{margin:0;max-width:60ch}
+a{color:inherit;text-underline-offset:.2em}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:6px 24px;border:0;background:var(--estanho);color:var(--sombra);font:600 19px Grenze,serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#fff}
+:focus-visible{outline:3px solid var(--brasa);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ABERTURA -->
+<style>
+.topo{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;overflow:hidden}
+.topo::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:130px;background:linear-gradient(#1f0b22 25%,#1f0b2200);pointer-events:none}
+nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+nav>a{font:600 32px "Grenze Gotisch",serif;text-decoration:none}
+nav div{display:flex;gap:clamp(12px,3vw,32px)}
+nav div a{display:flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+#cena{position:absolute;top:50%;right:-9vw;width:min(66vw,1000px);aspect-ratio:1;transform:translateY(-50%);touch-action:pan-y;cursor:grab}
+#cena:active{cursor:grabbing}
+#cena canvas,#cena svg{display:block;width:100%!important;height:100%!important}
+.nome{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;padding-block:32px 72px;pointer-events:none}
+.nome>*{pointer-events:auto}
+h1{font-size:clamp(60px,9.4vw,136px);line-height:.84;letter-spacing:-.01em}
+h1 span{display:block}
+.nome p{font-size:clamp(21px,2vw,26px);line-height:1.35;max-width:24ch}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+#malha{background:var(--noite);color:var(--estanho);box-shadow:inset 0 0 0 2px var(--estanho)}
+#malha:hover{background:var(--lapis)}
+@media(max-width:800px){
+ .topo{min-height:0}
+ #cena{position:relative;top:auto;right:auto;transform:none;width:118vw;margin:-24px -9vw -6vw}
+ .nome{padding-block:0 56px}
+}
+</style>
+<header class="topo" id="inicio">
+  <nav class="wrap" aria-label="Principal">
+    <a href="#inicio" aria-label="Lessa, início">Lessa</a>
+    <div><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+  </nav>
+  <div id="cena" tabindex="0" role="img" aria-label="Rosácea de vitral gótico em 3D. Arraste ou use as setas do teclado para girar."></div>
+  <div class="nome wrap">
+    <h1><span>Laura</span><span>Lessa</span><span>Nascimento</span></h1>
+    <p>Estudante de design. Crio interfaces e mundos em 3D.</p>
+    <div class="acoes">
+      <a class="btn" href="#projetos">Ver projetos</a>
+      <button class="btn" id="malha" type="button" aria-pressed="false">Mostrar a malha 3D</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- PROJETOS -->
+<style>
+.projetos{background:var(--lapis);padding-block:clamp(64px,9vw,120px) 0}
+.projetos header{display:grid;gap:12px;margin-bottom:clamp(36px,5vw,64px)}
+.arcada{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,28px);align-items:end}
+.janela{display:flex;flex-direction:column;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.janela svg{display:block;width:100%;height:auto}
+.janela .luz{transition:opacity .35s;opacity:0}
+.janela:hover .luz,.janela:focus-visible .luz{opacity:.28}
+.janela span{order:-1;display:block;padding-bottom:16px}
+.janela b{display:block;font:600 clamp(25px,2.4vw,32px)/1.05 "Grenze Gotisch",serif}
+.janela:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
+@media(max-width:800px){.arcada{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}}
+dialog{width:min(760px,100% - 32px);max-height:88vh;padding:0;border:0;background:var(--estanho);color:var(--sombra)}
+dialog::backdrop{background:#13061ae0}
+.caso{padding:clamp(24px,5vw,56px);display:grid;gap:24px}
+.caso h2{font-size:clamp(38px,6vw,60px)}
+.caso h3{font-size:29px;margin-bottom:6px;color:var(--rubi)}
+.caso .btn{background:var(--rubi);color:#fff;justify-self:start}
+</style>
+<section class="projetos" id="projetos">
+  <div class="wrap">
+    <header>
+      <h2>Projetos</h2>
+      <p>Abra uma janela para ver o processo. Por enquanto, os projetos são exemplos.</p>
+    </header>
+    <div class="arcada" id="arcada"></div>
+  </div>
+</section>
+<dialog id="caso" aria-labelledby="casoTitulo"><div class="caso">
+  <h2 id="casoTitulo"></h2><p id="casoResumo"></p><div id="casoPartes" style="display:grid;gap:24px"></div>
+  <button class="btn" type="button" id="fechar">Fechar</button>
+</div></dialog>
+
+<!-- SOBRE -->
+<style>
+.sobre{padding-block:clamp(72px,10vw,140px)}
+.sobre .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,7vw,104px);align-items:start}
+.sobre .texto{display:grid;gap:36px}
+.sobre .texto>p{font-size:clamp(24px,2.7vw,34px);line-height:1.3}
+.focos{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.focos h3{font-size:36px;color:var(--brasa);margin-bottom:8px}
+@media(max-width:800px){.sobre .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.focos{grid-template-columns:1fr}}
+</style>
+<section class="sobre" id="sobre"><div class="wrap">
+  <h2>Entre a tela e a matéria</h2>
+  <div class="texto">
+    <p>Sou Laura, estudante do bacharelado em design. Meu trabalho se divide entre o que se usa e o que se contempla.</p>
+    <div class="focos">
+      <div><h3>Interfaces</h3><p>Telas e fluxos pensados para quem vai usar, da estrutura ao acabamento visual.</p></div>
+      <div><h3>3D</h3><p>Objetos e ambientes construídos com forma, material e luz.</p></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<!-- CONTATO -->
+<style>
+.contato{background:var(--rubi);padding-block:clamp(72px,10vw,130px) 28px}
+.contato .wrap{display:grid;gap:28px;justify-items:start}
+.contato h2{font-size:clamp(50px,9vw,112px);line-height:.9;max-width:11ch}
+.contato p{font-size:22px}
+.contato small{font-size:17px;margin-top:clamp(40px,7vw,90px)}
+</style>
+<footer class="contato" id="contato"><div class="wrap">
+  <h2>Vamos trabalhar juntos?</h2>
+  <p>Estou em busca de oportunidades em design de interfaces e 3D.</p>
+  <a class="btn" href="https://www.linkedin.com/in/laura-lessa-nascimento-221330350/" target="_blank" rel="noopener">Conversar no LinkedIn</a>
+  <small>Laura Lessa Nascimento, 2026</small>
+</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+/* ---------- PROJETOS: troque os textos aqui ---------- */
+const projetos=[
+ {nome:'App de visita a museu',tipo:'Interface',alt:430,arte:'app',resumo:'Um guia de bolso para explorar o acervo de um museu.',partes:[['O desafio','Que problema existia e para quem.'],['O processo','Pesquisa, fluxos, rascunhos e as decisões que mudaram o rumo.'],['O resultado','Telas finais, protótipo e o que foi aprendido.']]},
+ {nome:'Capela submersa',tipo:'Ambiente 3D',alt:540,arte:'capela',resumo:'Um estudo de luz e atmosfera em um espaço gótico.',partes:[['A ideia','Referências e a sensação que a cena deveria passar.'],['A construção','Modelagem, materiais e iluminação, com imagens de cada etapa.'],['A cena final','Renders em tamanho grande ou um vídeo curto.']]},
+ {nome:'Lanterna de ferro',tipo:'Objeto 3D',alt:540,arte:'lanterna',resumo:'Modelagem de um objeto antigo, do bloco ao material.',partes:[['A ideia','Referências reais e proporções do objeto.'],['A construção','Malha, texturas e desgaste do metal.'],['O objeto final','Renders de vários ângulos.']]},
+ {nome:'Painel de biblioteca',tipo:'Interface',alt:430,arte:'painel',resumo:'Um painel para acompanhar empréstimos e reservas.',partes:[['O desafio','Que problema existia e para quem.'],['O processo','Organização da informação, componentes e testes.'],['O resultado','Telas finais e o que foi aprendido.']]}
+];
+/* ----------------------------------------------------- */
+const ogiva=(x,y,w,h)=>{const m=x+w/2,a=Math.min(h,w*.95);return `M${x} ${y+h}V${y+a}Q${x+w*.04} ${y+a*.36} ${m} ${y}Q${x+w*.96} ${y+a*.36} ${x+w} ${y+a}V${y+h}Z`};
+const artes={
+ app:h=>`<rect width="300" height="${h}" fill="#c8173f"/><circle cx="150" cy="${h-215}" r="150" fill="#e8436a"/>
+  <rect x="66" y="${h-275}" width="168" height="300" rx="22" fill="#13061a"/><rect x="75" y="${h-266}" width="150" height="290" rx="14" fill="#eae3ee"/>
+  <path d="${ogiva(93,h-244,114,132)}" fill="#2f3fb8"/><circle cx="150" cy="${h-182}" r="19" fill="#ff9db2"/><path d="M118 ${h-112}q4-48 32-48t32 48z" fill="#ff9db2"/>
+  <rect x="93" y="${h-96}" width="86" height="11" fill="#13061a"/><rect x="93" y="${h-77}" width="114" height="6" fill="#9a8da3"/><rect x="93" y="${h-65}" width="96" height="6" fill="#9a8da3"/><rect x="93" y="${h-44}" width="114" height="28" fill="#8e0f34"/>`,
+ capela:h=>{let s=`<rect width="300" height="${h}" fill="#0b2a5e"/>`;const c=['#113c7c','#17539b','#1f70b8','#3b98d2','#8ed2ee'];c.forEach((k,i)=>{const w=236-i*46;s+=`<path d="${ogiva(150-w/2,72+i*42,w,h-72-i*42-(i*19))}" fill="${k}"/>`});
+  return s+`<path d="M0 ${h}L126 ${h-76}H174L300 ${h}Z" fill="#0b2a5e" opacity=".75"/><path d="M118 ${h}L142 ${h-76}H158L182 ${h}Z" fill="#8ed2ee" opacity=".55"/>`+[[70,300,5],[84,262,3],[222,340,6],[208,300,3],[232,240,4]].map(b=>`<circle cx="${b[0]}" cy="${b[1]}" r="${b[2]}" fill="none" stroke="#c9ecfa" stroke-width="1.5"/>`).join('')},
+ lanterna:h=>{const y=h-320;let s=`<rect width="300" height="${h}" fill="#4a1457"/><circle cx="150" cy="${y+140}" r="138" fill="#7a2380"/><circle cx="150" cy="${y+140}" r="92" fill="#b8418f"/><path d="M150 0V${y+4}" stroke="#13061a" stroke-width="5"/><circle cx="150" cy="${y+12}" r="13" fill="none" stroke="#13061a" stroke-width="6"/>
+  <path d="M150 ${y+22}L214 ${y+76}H86Z" fill="#13061a"/><path d="M94 ${y+76}H206L194 ${y+212}H106Z" fill="#ffb3c1"/><path d="M150 ${y+112}q30 40 0 66q-30-26 0-66" fill="#fff4f6"/><rect x="138" y="${y+176}" width="24" height="36" fill="#c8173f"/>`;
+  for(const [a,b] of [[94,106],[131,135],[169,165],[206,194]])s+=`<path d="M${a} ${y+76}L${b} ${y+212}" stroke="#13061a" stroke-width="6"/>`;
+  return s+`<path d="M86 ${y+212}H214L202 ${y+240}H98Z" fill="#13061a"/>`},
+ painel:h=>`<rect width="300" height="${h}" fill="#2f3fb8"/><circle cx="150" cy="130" r="86" fill="#5265e0"/><rect x="34" y="${h-250}" width="232" height="196" fill="#13061a"/><rect x="42" y="${h-242}" width="44" height="180" fill="#8e0f34"/><rect x="94" y="${h-242}" width="164" height="180" fill="#eae3ee"/>
+  ${[0,1,2].map(i=>`<path d="${ogiva(104+i*50,h-230,42,58)}" fill="${['#c8173f','#2f3fb8','#7a2380'][i]}"/><circle cx="64" cy="${h-216+i*28}" r="7" fill="#ff9db2"/>`).join('')}
+  ${[62,38,80,54,96,70].map((v,i)=>`<rect x="${106+i*24}" y="${h-74-v*.85}" width="15" height="${v*.85}" fill="#13061a"/>`).join('')}<path d="M126 ${h-54}H174L186 ${h}H114Z" fill="#13061a"/>`
+};
+const arcada=document.getElementById('arcada'),caso=document.getElementById('caso');
+arcada.innerHTML=projetos.map((p,i)=>`<button class="janela" type="button" data-i="${i}" aria-haspopup="dialog"><svg viewBox="0 0 300 ${p.alt}" aria-hidden="true"><clipPath id="j${i}"><path d="${ogiva(8,8,284,p.alt)}"/></clipPath><g clip-path="url(#j${i})">${artes[p.arte](p.alt)}<rect class="luz" width="300" height="${p.alt}" fill="#fff"/></g><path d="${ogiva(5,6,290,p.alt+20)}" fill="none" stroke="#13061a" stroke-width="10"/></svg><span><b>${p.nome}</b>${p.tipo}</span></button>`).join('');
+arcada.addEventListener('click',e=>{const b=e.target.closest('.janela');if(!b)return;const p=projetos[b.dataset.i];
+ document.getElementById('casoTitulo').textContent=p.nome;document.getElementById('casoResumo').textContent=p.resumo;
+ document.getElementById('casoPartes').innerHTML=p.partes.map(([t,x])=>`<div><h3>${t}</h3><p>${x}</p></div>`).join('');caso.showModal();caso.scrollTop=0});
+document.getElementById('fechar').addEventListener('click',()=>caso.close());
+caso.addEventListener('click',e=>{if(e.target===caso)caso.close()});
+
+/* ---------- ROSÁCEA: a mesma geometria serve ao 3D e à versão plana ---------- */
+const cor={r:'#e0193f',R:'#ff5c7f',a:'#2f46d8',A:'#6f8bff',v:'#8a2aa8',p:'#ffd3dd'};
+const gira=(pts,a)=>pts.map(([x,y])=>[x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a)]);
+const disco=(x,y,r,n=36)=>Array.from({length:n},(_,i)=>[x+r*Math.cos(i/n*2*Math.PI),y+r*Math.sin(i/n*2*Math.PI)]);
+const larg=u=>u<1.95?.18+(u-.98)/.97*.25:.43*(1-((u-1.95)/.55)**1.8);
+const fatia=(a,b,n=14)=>{const s=[],t=[];for(let i=0;i<=n;i++){const u=a+(b-a)*i/n,w=Math.max(larg(u),.002);s.push([u,w]);t.unshift([u,-w])}return s.concat(t)};
+const vaos=[],vidros=[],T=Math.PI*2;
+const poe=(p,c)=>{vaos.push(p);vidros.push([p,c])};
+poe(disco(0,0,.22),cor.p);
+for(let i=0;i<6;i++)poe(gira(disco(.56,0,.2),i/6*T),i%2?cor.r:cor.a);
+for(let i=0;i<12;i++){const a=i/12*T+Math.PI/12,k=i%2;
+ vaos.push(gira(fatia(.98,2.5,28),a));
+ [[.98,1.3,k?cor.p:cor.R],[1.33,1.74,k?cor.a:cor.r],[1.77,2.12,k?cor.A:cor.v],[2.15,2.5,k?cor.r:cor.a]].forEach(([x,y,c])=>vidros.push([gira(fatia(x,y),a),c]));
+ poe(gira(disco(2.5,0,.26),i/12*T),k?cor.v:cor.R)}
+
+const cena=document.getElementById('cena'),botao=document.getElementById('malha');
+const plano=()=>{const d=p=>'M'+p.map(q=>q.map(n=>n.toFixed(3)).join(' ')).join('L')+'Z';
+ cena.innerHTML=`<svg viewBox="-3.4 -3.4 6.8 6.8"><circle r="2.95" fill="#6c5f78"/>${vaos.map(p=>`<path d="${d(p)}" fill="#13061a"/>`).join('')}${vidros.map(([p,c])=>`<path d="${d(p)}" fill="${c}"/>`).join('')}</svg>`;botao.hidden=true;cena.style.cursor='auto'};
+try{
+ const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const R=new THREE.WebGLRenderer({antialias:true,alpha:true});
+ R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;cena.append(R.domElement);
+ const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(32,1,.1,50);C.position.z=12.4;
+ const G=new THREE.Group();S.add(G);
+ const V=p=>p.map(([x,y])=>new THREE.Vector2(x,y));
+ const forma=new THREE.Shape(V(disco(0,0,2.95,120)));forma.holes=vaos.map(p=>new THREE.Path(V(p)));
+ const pedra=new THREE.MeshStandardMaterial({color:new THREE.Color('#58436c').convertSRGBToLinear(),metalness:.5,roughness:.38});
+ const corpo=new THREE.Mesh(new THREE.ExtrudeGeometry(forma,{depth:.34,bevelEnabled:true,bevelThickness:.09,bevelSize:.045,bevelSegments:3,curveSegments:4}),pedra);corpo.position.z=-.17;G.add(corpo);
+ const aro=new THREE.Mesh(new THREE.TorusGeometry(2.98,.13,10,120),pedra);G.add(aro);
+ const mats=[pedra];
+ vidros.forEach(([p,c])=>{const g=new THREE.ShapeGeometry(new THREE.Shape(V(p))),base=new THREE.Color(c).convertSRGBToLinear(),pos=g.attributes.position,k=[];
+  for(let i=0;i<pos.count;i++){const f=1.15-.2*Math.hypot(pos.getX(i),pos.getY(i))+.22*Math.sin(pos.getX(i)*5+pos.getY(i)*3);k.push(base.r*f,base.g*f,base.b*f)}
+  g.setAttribute('color',new THREE.Float32BufferAttribute(k,3));
+  const m=new THREE.MeshBasicMaterial({vertexColors:true,side:THREE.DoubleSide});mats.push(m);G.add(new THREE.Mesh(g,m))});
+ const tela=document.createElement('canvas');tela.width=tela.height=256;const x=tela.getContext('2d'),gr=x.createRadialGradient(128,128,20,128,128,128);
+ gr.addColorStop(0,'rgba(224,40,90,.75)');gr.addColorStop(.6,'rgba(110,40,170,.3)');gr.addColorStop(1,'rgba(31,11,34,0)');x.fillStyle=gr;x.fillRect(0,0,256,256);
+ const halo=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(tela),transparent:true,depthWrite:false}));halo.scale.set(8.2,8.2,1);halo.position.z=-2.5;S.add(halo);
+ S.add(new THREE.AmbientLight('#8d7cb0',.55));
+ const luz=new THREE.PointLight('#ffd9e6',1.15,0);luz.position.set(-3,4,6);S.add(luz);
+ const l2=new THREE.PointLight('#5b74ff',1.3,0);l2.position.set(5,-4,4);S.add(l2);
+ let ax=.12,ay=-.42,tx=ax,ty=ay,pega=null,visto=true;
+ const lim=(v,m)=>Math.max(-m,Math.min(m,v));
+ cena.addEventListener('pointerdown',e=>{pega=[e.clientX,e.clientY,tx,ty];cena.setPointerCapture(e.pointerId)});
+ cena.addEventListener('pointermove',e=>{if(pega){ty=lim(pega[3]+(e.clientX-pega[0])*.006,1.25);tx=lim(pega[2]+(e.clientY-pega[1])*.006,.9)}
+  const b=cena.getBoundingClientRect();luz.position.set(((e.clientX-b.left)/b.width-.5)*10,-((e.clientY-b.top)/b.height-.5)*10,5);if(calmo)pinta()});
+ ['pointerup','pointercancel'].forEach(n=>cena.addEventListener(n,()=>pega=null));
+ cena.addEventListener('keydown',e=>{const k={ArrowLeft:[0,-.15],ArrowRight:[0,.15],ArrowUp:[-.15,0],ArrowDown:[.15,0]}[e.key];if(!k)return;e.preventDefault();tx=lim(tx+k[0],.9);ty=lim(ty+k[1],1.25);if(calmo)pinta()});
+ botao.addEventListener('click',()=>{const on=botao.getAttribute('aria-pressed')!=='true';botao.setAttribute('aria-pressed',on);botao.textContent=on?'Mostrar o vitral':'Mostrar a malha 3D';mats.forEach(m=>m.wireframe=on);halo.visible=!on;if(calmo)pinta()});
+ const pinta=(t=0)=>{if(calmo){ax=tx;ay=ty}else{ax+=(tx-ax)*.08;ay+=(ty-ay)*.08}
+  G.rotation.set(ax,ay+(calmo?0:Math.sin(t/2600)*.09),calmo?0:t/90000);R.render(S,C)};
+ const mede=()=>{R.setSize(cena.clientWidth,cena.clientHeight,false);pinta(performance.now())};
+ const ro=new ResizeObserver(mede);ro.observe(cena);
+ const io=new IntersectionObserver(e=>{visto=e[0].isIntersecting});io.observe(cena);
+ if(!calmo){const anima=t=>{if(visto)pinta(t);requestAnimationFrame(anima)};requestAnimationFrame(anima)}
+}catch(e){plano()}
+}
+</script>
+</body>
+</html>
