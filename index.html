@@ -45,11 +45,16 @@ section,footer{padding-inline:var(--lado)}
 nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px var(--lado);border-bottom:1px solid transparent;transition:background .4s}
 nav.rolou,nav.dentro{background:#1a1714f0;border-color:var(--fio)}
 nav div{display:flex;gap:clamp(14px,3vw,32px)}
-@media(max-width:420px){nav .m{letter-spacing:0}nav div{gap:12px}}
+.lingua{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.lingua span{display:flex;border:1px solid var(--sangue);transition:border-color .3s}
+.lingua b,.lingua i{font-weight:400;font-style:normal;padding:4px 9px;color:var(--claro);transition:background .3s}
+.lingua b{background:var(--sangue)}
+.lingua:hover span{border-color:var(--sinal)}.lingua:hover i{background:#b2000059}
+@media(max-width:420px){.lingua b,.lingua i{padding:4px 6px}nav .m{letter-spacing:0}nav div{gap:12px}}
 </style>
 <nav id="barra" aria-label="Principal">
   <a class="m liga" href="#inicio" id="marca">LLN</a>
-  <div><a class="m liga" href="#projetos">Projetos</a><a class="m liga" href="#sobre">Sobre</a><a class="m liga" href="#contato">Contato</a><a class="m liga v" id="idioma" href="en/index.html" hreflang="en" lang="en" aria-label="English version">EN</a></div>
+  <div><a class="m liga" href="#projetos">Projetos</a><a class="m liga" href="#sobre">Sobre</a><a class="m liga" href="#contato">Contato</a><a class="m lingua" id="idioma" href="en/index.html" hreflang="en" lang="en" aria-label="PT / EN: English version"><span><b>PT</b><i>EN</i></span></a></div>
 </nav>
 
 <main id="casa">
