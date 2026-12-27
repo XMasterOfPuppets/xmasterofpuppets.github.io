@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Laura Lessa Nascimento</title>
-<meta name="claude:search" content="Portfólio pessoal de design, em português. Visual escuro e quente, com off-white, vermelho-sangue, serifa enorme com efeito glitch e granulado. Cinco projetos de interface, 3D, embalagem e editorial abrem páginas próprias, e uma personagem 3D gira em 360 graus. Traz apresentação, ferramentas e contato.">
-<meta name="description" content="Portfólio de Laura Lessa Nascimento, estudante de Design na ESPM: interfaces, 3D, editorial e embalagem.">
+<meta name="claude:search" content="Portfólio pessoal de design, em português. Visual escuro e quente, com off-white, vermelho-sangue, serifa enorme com efeito glitch e granulado. Sete projetos de interface, 3D, identidade, embalagem e editorial abrem páginas próprias, e uma personagem 3D gira em 360 graus. Traz apresentação, ferramentas e contato.">
+<meta name="description" content="Portfólio de Laura Lessa Nascimento, estudante de Design na ESPM: interfaces, 3D, identidade, editorial e embalagem.">
 <meta name="theme-color" content="#1A1714">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231A1714'/%3E%3Cpath d='M9 6h7v2h-2v15h6l2-5h2l-1 8H9v-2h2V8H9z' fill='%23B20000'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,7 +69,7 @@ nav div{display:flex;gap:clamp(14px,3vw,32px)}
 <section class="abre" id="inicio">
   <div class="linha m"><div>Portfólio acadêmico<br>ESPM, 2026</div><div class="some" style="text-align:right">Estudante de Design<br>São Paulo, BR</div></div>
   <h1 aria-label="Laura Lessa"><span class="falha" data-t="Laura" aria-hidden="true">Laura</span><span class="falha oca" data-t="Lessa" aria-hidden="true">Lessa</span></h1>
-  <div class="linha pe"><span class="m some" style="text-transform:none;letter-spacing:0">Interfaces. 3D. Editorial. Embalagem.</span><a class="m liga" href="#projetos">Ver projetos&nbsp;<span class="v">→</span></a></div>
+  <div class="linha pe"><span class="m some" style="text-transform:none;letter-spacing:0">Interfaces. 3D. Editorial. Identidade. Embalagem.</span><a class="m liga" href="#projetos">Ver projetos&nbsp;<span class="v">→</span></a></div>
 </section>
 
 <!-- PROJETOS -->
@@ -79,6 +79,7 @@ nav div{display:flex;gap:clamp(14px,3vw,32px)}
 .grade{display:grid;gap:12px;grid-template-columns:1.2fr 1fr 1fr;grid-auto-rows:minmax(300px,24vw)}
 .carta{position:relative;display:block;overflow:hidden;background:var(--cartao);text-decoration:none}
 .carta:first-child{grid-row:span 2}
+@media(min-width:901px){.carta:last-child{grid-column:span 2}}
 .carta>img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 20%;filter:grayscale(20%) contrast(1.05);transition:transform .7s cubic-bezier(.16,1,.3,1),filter .7s}
 .carta:hover>img{transform:scale(1.05);filter:none}
 .carta.joana{background:radial-gradient(ellipse at 100% 0,#6e0000cc,transparent 70%),var(--cartao)}
@@ -110,7 +111,7 @@ nav div{display:flex;gap:clamp(14px,3vw,32px)}
 .lista ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;font:400 15px/1.5 var(--mono)}
 .lista li{transition:color .2s,transform .2s}.lista li:hover{color:var(--sinal);transform:translateX(4px)}
 figure{margin:0}
-figure img{display:block;width:100%;height:auto}
+figure img,figure video{display:block;width:100%;height:auto}
 figcaption{font:400 13px/1.5 var(--mono);color:var(--fraco);margin-top:10px}
 @media(max-width:820px){.dupla{grid-template-columns:1fr}}
 </style>
@@ -240,13 +241,31 @@ const projetos=[
  partes:[
  {t:'A oportunidade',x:'A caixa de fósforos costuma ser só um recipiente. O projeto parte da relação simbólica com o fogo para dar a ela uma segunda vida: acender a vela e depois abrigar a luz.',imgs:[['match-luz','Embalagem ao lado da lanterna acesa','Embalagem e lanterna']]},
  {t:'A estrutura',x:'Uma luva externa protege a caixa recortada com rosas. Dentro cabe uma vela de LED ou uma vela pequena, e os recortes projetam o desenho no ambiente.',imgs:[['match-aberta','Caixa aberta mostrando a porta recortada','A caixa aberta']]},
- {t:'A linguagem',x:'O estilo dark romantic aparece no bordô, no preto e nos padrões florais. A Playfair Display dá à embalagem um ar editorial.',imgs:[['match-faces','As quatro faces planificadas da embalagem','As quatro faces da embalagem'],['match-mesa','Lanterna acesa em uma mesa de jantar','Momento de uso']]}]}
+ {t:'A linguagem',x:'O estilo dark romantic aparece no bordô, no preto e nos padrões florais. A Playfair Display dá à embalagem um ar editorial.',imgs:[['match-faces','As quatro faces planificadas da embalagem','As quatro faces da embalagem'],['match-mesa','Lanterna acesa em uma mesa de jantar','Momento de uso']]}]},
+{id:'agiliza',nome:'AgilizaONG',tipo:'Identidade visual',tags:['Identidade','Motion','Branding'],capa:'agiliza-metro',topo:'agiliza-metro',
+ resumo:'Identidade visual e motion para uma consultoria que ajuda ONGs a se profissionalizar.',
+ ficha:[['Área','Identidade visual e motion'],['Contexto','Projeto integrado do 2º semestre de Design, ESPM'],['Equipe','Anne Larissa Ferreira, Flavia Guimarães, Isabel Assada, Laura Lessa e Mariana Valentini']],
+ partes:[
+ {t:'A marca',x:'As letras se conectam como as pessoas e as causas que a Agiliza aproxima. No símbolo, mãos se entrelaçam em um círculo, uma imagem de apoio mútuo.',par:1,imgs:[['agiliza-logo.mp4','Animação em que as mãos formam o círculo e o nome Agiliza ONG aparece','Animação do logotipo'],['agiliza-bottons','Bottons com o símbolo das mãos entrelaçadas','O símbolo em bottons']]},
+ {t:'O sistema visual',x:'As curvas do símbolo saem do logotipo e viram ondas, que organizam todas as peças. O laranja e o azul-escuro dão contraste, com Poppins nos títulos e Lato nos textos.',imgs:[['agiliza-cores','Páginas do guia com a paleta de cores e a tipografia','Cores e tipografia no guia da marca']]},
+ {t:'Em movimento',x:'Nos painéis digitais, as ondas entram em cena e abrem espaço para a mensagem.',imgs:[['agiliza-painel.mp4','Painel animado com a frase Sua missão é inspirar, a nossa é fazer sua ONG prosperar','Painel horizontal para o metrô']]},
+ {t:'Aplicações',x:'A identidade foi do ponto de ônibus às redes sociais, passando por brindes e uniforme.',par:1,imgs:[['agiliza-ponto.mp4','Painel vertical animado com ondas laranja e azul','Painel para ponto de ônibus'],['agiliza-camiseta','Camiseta azul-escura com o logotipo nas costas','Camiseta'],['agiliza-social','Perfil e publicações da marca em rede social','Redes sociais'],['agiliza-canecas','Duas canecas com as ondas da marca','Canecas']]}]},
+{id:'neutra',nome:'Neutra',tipo:'Embalagem',tags:['Embalagem','Branding','Ilustração'],capa:'neutra-faces',topo:'neutra-faces',
+ resumo:'Uma família de águas gaseificadas em que cada sabor fala com um público diferente, sem perder a unidade da marca.',
+ ficha:[['Área','Embalagem e identidade de linha'],['Contexto','Projeto IV: embalagem, Design ESPM'],['Equipe','Anne Larissa, João Pedro Lopes, Laura Lessa, Matheus Inhan e Nicole Murata']],
+ partes:[
+ {t:'O desafio',x:'Padronizar uma marca com cinco produtos de propostas distintas: maracujá com passiflora, laranja vitaminada, tangerina isotônica, limão refrescante e maçã com filtro solar.',imgs:[['neutra-familia','As cinco embalagens da linha Neutra lado a lado','A família Neutra']]},
+ {t:'As referências',x:'Água, bem-estar, texturas de fruta e formas geométricas deram o tom da linha e a paleta de cores.',imgs:[['neutra-referencias','Painel com fotos de água, frutas, corpo e padrões geométricos','Painel de referências']]},
+ {t:'O sistema',x:'A estrutura é sempre a mesma: a fruta cortada no alto, o texto em arco ao redor dela e a base azul. Mudam a cor, a fruta e os selos. A laranja ainda ganhou um mascote.',par:1,imgs:[['neutra-laranja','Embalagem de laranja com um mascote','Laranja vitaminada'],['neutra-tangerina','Embalagem de tangerina','Tangerina isotônica'],['neutra-maracuja','Embalagem de maracujá','Maracujá com passiflora'],['neutra-maca','Embalagem de maçã','Maçã com filtro solar']]},
+ {t:'',x:'',imgs:[['neutra-faces','As cinco faces frontais lado a lado','As cinco faces']]}]}
 ];
 /* ----------------------------------------------------- */
 const $=i=>document.getElementById(i),casa=$('casa'),caso=$('caso'),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const dois=n=>String(n).padStart(2,'0'),quadro=(v,k)=>`img/joana-${v}${dois(k)}.webp`;
 const carrega=v=>Array.from({length:24},(_,k)=>{const m=new Image();m.src=quadro(v,k);return m});
 const olho=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('ok');olho.unobserve(e.target)}}),{threshold:.08});
+/* os vídeos tocam sozinhos quando aparecem na tela */
+const cine=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting&&!calmo)e.target.play().catch(()=>{});else e.target.pause()}),{threshold:.35});
 const surge=r=>r.querySelectorAll('.surge').forEach(e=>olho.observe(e));
 
 $('grade').innerHTML=projetos.map((p,i)=>`<a class="carta surge ${p.id}" href="#${p.id}"><img src="img/${p.capa}.webp" alt=""><div class="info"><i>${p.tags.join(' / ')}</i><div class="m v">${dois(i+1)} — ${p.tipo}</div><h3>${p.nome}</h3></div></a>`).join('');
@@ -255,7 +274,7 @@ $('grade').innerHTML=projetos.map((p,i)=>`<a class="carta surge ${p.id}" href="#
  c.addEventListener('pointerenter',e=>{if(calmo||e.pointerType==='touch')return;q=q||carrega('');clearInterval(t);t=setInterval(()=>{k=(k+1)%24;if(q[k].complete)im.src=q[k].src},110)});
  c.addEventListener('pointerleave',()=>clearInterval(t))}
 
-const fig=([a,d,l])=>`<figure class="surge"><img src="img/${a}.webp" alt="${d}" loading="lazy"><figcaption>${l}</figcaption></figure>`;
+const fig=([a,d,l])=>`<figure class="surge">${a.endsWith('.mp4')?`<video src="img/${a}" poster="img/${a.slice(0,-4)}-capa.webp" aria-label="${d}" muted loop playsinline controls preload="metadata"></video>`:`<img src="img/${a}.webp" alt="${d}" loading="lazy">`}<figcaption>${l}</figcaption></figure>`;
 let relogio=0;
 const abre=i=>{const p=projetos[i],n=projetos[(i+1)%projetos.length];let c=0;clearInterval(relogio);
  const titulo=`<div><div class="m v">${dois(i+1)} — ${p.tipo}</div><h1>${p.nome}</h1><p>${p.resumo}</p><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join('')}</div>${p.link?`<a class="m liga" style="margin-top:20px" href="${p.link[0]}" target="_blank" rel="noopener">${p.link[1]}&nbsp;<span class="v">→</span></a>`:''}</div>`;
@@ -273,7 +292,7 @@ const abre=i=>{const p=projetos[i],n=projetos[(i+1)%projetos.length];let c=0;cle
   q.addEventListener('pointermove',e=>{if(g)poe(g[1]-Math.round((e.clientX-g[0])/16))});
   ['pointerup','pointercancel'].forEach(t=>q.addEventListener(t,()=>g=null));
   anda(!calmo)}
- surge(caso);casa.hidden=true;caso.hidden=false;$('marca').textContent='← LLN';$('barra').classList.add('dentro');document.title=p.nome+' | Laura Lessa Nascimento';scrollTo({top:0,behavior:'instant'})};
+ surge(caso);caso.querySelectorAll('video').forEach(v=>cine.observe(v));casa.hidden=true;caso.hidden=false;$('marca').textContent='← LLN';$('barra').classList.add('dentro');document.title=p.nome+' | Laura Lessa Nascimento';scrollTo({top:0,behavior:'instant'})};
 /* cada projeto tem endereço próprio, ex.: lessa.art.br/#nipa */
 const rota=()=>{const h=location.hash.slice(1),i=projetos.findIndex(p=>p.id===h);
  if(i>=0){abre(i);if(rota.ja)caso.focus({preventScroll:true})}
